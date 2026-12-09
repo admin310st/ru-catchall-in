@@ -1,0 +1,1 @@
+import{n as e}from"./session-B0Qz2TTB.js";import{t}from"./boot-CZkZ-ext.js";import{i as n,r}from"./turnstile-DC_Drz-t.js";import{t as i}from"./contact-form-IkvhevGj.js";t(),r(),i(),document.querySelector(`[data-panel-link]`)&&e().then(e=>{if(n(e!==null),e)for(let e of document.querySelectorAll(`[data-plan-cta]`))e.href=`/domains`});
